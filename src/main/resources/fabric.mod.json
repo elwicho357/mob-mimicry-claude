@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mimicry",
+  "version": "${version}",
+  "name": "Mímica de Mobs",
+  "description": "Algunas criaturas pasivas son impostores...",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mimicry.MimicryMod"],
+    "client": ["dev.mimicry.client.MimicryClient"]
+  },
+  "mixins": ["mimicry.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": ">=1.21 <1.21.2",
+    "java": ">=21",
+    "fabric-api": ">=0.100.1"
+  }
+}
